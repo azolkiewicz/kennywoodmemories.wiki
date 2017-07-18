@@ -1,0 +1,1 @@
+This is where we will discuss our schema considerations.
