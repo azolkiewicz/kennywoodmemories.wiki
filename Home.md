@@ -5,7 +5,7 @@
 * [Our Schema](https://github.com/azolkiewicz/kennywoodmemories/blob/master/kennywood.xsd)
 * [Schema Considerations](https://github.com/azolkiewicz/kennywoodmemories/wiki/Schema-Considerations)
 * [Application Profile](insert link)
-* [Functional Requirements](https://github.com/azolkiewicz/kennywoodmemories/wiki/Functional-Requirements]
+* [Functional Requirements](https://github.com/azolkiewicz/kennywoodmemories/wiki/Functional-Requirements)
 * [Overview of Controlled Vocabularies and Encoding Schemes](insert link)
 * Sample Records
     * [Record 1](link)
