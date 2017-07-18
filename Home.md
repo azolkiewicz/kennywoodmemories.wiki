@@ -1,4 +1,4 @@
-# Welcome to the kennywoodmemories wiki!
+# Welcome to the Kennywood Memories wiki!
 ***
 ### Table of Contents
 * [Our Users](https://github.com/azolkiewicz/kennywoodmemories/wiki/Our-Users)
