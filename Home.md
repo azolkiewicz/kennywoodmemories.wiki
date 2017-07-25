@@ -8,7 +8,7 @@
 * [Functional Requirements](https://github.com/azolkiewicz/kennywoodmemories/wiki/Functional-Requirements)
 * [Overview of Controlled Vocabularies and Encoding Schemes](insert link)
 * Sample Records
-    * [Record 1](insert link)
+    * [Record 1](https://github.com/azolkiewicz/kennywoodmemories/blob/master/kw001.xml)
     * [Record 2](insert link)
     * [Record 3](insert link)
     * [Record 4](insert link)
