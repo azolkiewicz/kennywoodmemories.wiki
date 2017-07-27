@@ -22,4 +22,5 @@
     * [Record 12](insert link)
     * [Record 13](insert link)
     * [Record 14](insert link)
-
+* [Record 1 Crosswalked to DC](https://github.com/azolkiewicz/kennywoodmemories/blob/master/kw001dc.xml)
+* [Record 2 Crosswalked to DC](https://github.com/azolkiewicz/kennywoodmemories/blob/master/kw002dc.xml)
