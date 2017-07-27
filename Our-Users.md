@@ -1,1 +1,1 @@
-This is where we will discuss our users.
+This collection contains a variety of historical and informational items produced by third parties, official promotional material, and commemorative items created by park visitors or records of their experience of visiting the park.  This collection is intended for use by those seeking to learn about the park and its position within the history of the local Pittsburgh area.
