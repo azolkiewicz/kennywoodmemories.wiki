@@ -1,3 +1,5 @@
+***
+
 _Origin & Record Info_
 
 **ISO 8601:** An international standard covering the exchange of date and time-related data. The purpose of this standard is to provide an unambiguous and well-defined method of representing dates and times, so as to avoid misinterpretation of numeric representations of dates and times, particularly when data are transferred between countries with different conventions for writing numeric dates and times. Dates and times are arranged so the largest temporal term (the year) is placed to the left and each successively smaller term is placed to the right of the previous term.
@@ -77,3 +79,5 @@ The following elements may be used with <productionOrigin>:
 
 * first party – The resource was produced by or in collaboration with Kennywood Park.
 * third party – The resource was produced independently of Kennywood Park.
+
+***
