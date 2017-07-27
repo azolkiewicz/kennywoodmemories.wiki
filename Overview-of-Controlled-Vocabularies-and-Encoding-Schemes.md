@@ -34,13 +34,13 @@ The following elements may be used with <typeOfResource>:
 
 _Subject_
 
-**Library of Congress Subject Headings:** The Library of Congress Subject Headings (LCSH) comprise a thesaurus of subject headings, maintained by the United States Library of Congress, for use in bibliographic records.  They can be found here https://www.loc.gov/aba/cataloging/subject/.
+**Library of Congress Subject Headings:** The Library of Congress Subject Headings (LCSH) comprise a thesaurus of subject headings, maintained by the United States Library of Congress, for use in bibliographic records.  They can be found [here](https://www.loc.gov/aba/cataloging/subject/).
 
 ***
 
 _Language_
 
-**ISO 639-2:** Lists codes for the representation of the names of languages. The three-letter codes given for each language in this part of the standard are referred to as "Alpha-3" codes. There are 464 entries in the list of ISO 639-2 codes.
+**ISO 639-2:** Lists codes for the representation of the names of languages. The three-letter codes given for each language in this part of the standard are referred to as "Alpha-3" codes. There are 464 entries in the list of ISO 639-2 codes. They can be found [here](https://www.loc.gov/standards/iso639-2/php/code_list.php).
 
 ***
 
