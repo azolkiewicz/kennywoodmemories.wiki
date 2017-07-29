@@ -6,16 +6,18 @@ This collection contains a wide variety of objects, records, visual media, and t
 
 Basic searching across the entirety of the collection will include object titles, creator names, types of resource,non-local object identifiers (where available), language, date of creation, VRA subject headings, and abstract entries.  Abstract searching is limited to predefined keywords including ride names to allow for users to receive search results for content related to specific attractions and rides. This type of searching is intended for casual users.  
 
-Included elements: mods:titleInfo, mods:title; mods:name, mods:namePart, mods:role, mods:roleTerm; mods:identifier; mods:originInfo, mods:dateCreated; mods:typeOfResource; vra:subjectSet, vra:subject, vra:term; mods:language, mods:languageTerm; mods:form; dc:description
+_Included elements:_ mods:titleInfo, mods:title; mods:name, mods:namePart, mods:role, mods:roleTerm; mods:identifier; mods:originInfo, mods:dateCreated; mods:typeOfResource; vra:subjectSet, vra:subject, vra:term; mods:language, mods:languageTerm; mods:form; dc:description
 
 ### Range Search
 
-Users seeking more specific types of resources and content are able to limit their search results based on the recorded date of creation or publication of objects as well as search for a range of dates. Included elements: mods:dateCreated
+Users seeking more specific types of resources and content are able to limit their search results based on the recorded date of creation or publication of objects as well as search for a range of dates.
+
+ _Included elements:_ mods:dateCreated
 
 ### Faceted Search
 
 Users seeking specific types of information and material within the collection will be able to filter their searches by types of resources (still images, texts, multimedia), creation or publication date, VRA subject headings, language, and local metadata fields purpose, production origin, and source hierarchy.  These local terms allow interested parties to separate primary source objects like photographs, souvenirs, and audiovisual media  from secondary source portions of the collection that contain similar titles, subject headings, and creation dates.  Because Kennywood Park is a functioning corporate entity, separating officially sanctioned or produced materials present in the collection from material created by the general populace will be of use to researchers seeking to study Kennywood’s place in the public memory of the Pittsburgh area.  
 
-Included elements: kw:purpose; kw:sourceHierarchy; kw:productionOrigin; mods:language, mods:languageTerm; vra:subjectSet, vra:subject, vra:term; mods:typeOfResource; mods:dateCreated; mods:form
+_Included elements:_ kw:purpose; kw:sourceHierarchy; kw:productionOrigin; mods:language, mods:languageTerm; vra:subjectSet, vra:subject, vra:term; mods:typeOfResource; mods:dateCreated; mods:form
 
 The metadata fields for record creation information, physical description elements beyond form, and access condition are omitted from search fields but visible within records.  Information like page length and date of metadata creation are not useful search terms for most users and would present a problem to record discovery if included.  Metadata about ride and attraction names are limited to object titles and abstract fields as denoting every instance of a ride or attraction being included as a separate element was deemed too time and labor intensive for the size of the total collection.
