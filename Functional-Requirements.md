@@ -1,4 +1,3 @@
-### Functional Requirements
 
 This collection contains a wide variety of objects, records, visual media, and texts created by or for Kennywood Park in an official capacity, park visitors for personal celebratory or commemorative purposes, and by scholars or other unaffiliated creators seeking to document or provide information about Kennywood’s history and its impact on the local community.  We believe that this variety of information will be of interest to a user base with diverse purposes who will need to be able to tailor their searches for specific types and forms of objects within the collection and take advantage of our local elements to separate primary and secondary source objects as well as filter objects by their intended purpose (marketing or education) and affiliation with Kennywood Park.
 
